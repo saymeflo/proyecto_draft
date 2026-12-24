@@ -1,3 +1,5 @@
+<!--Diseño y Desarrollo Web - Primera Evaluacion Sem03  -->
+
 <!doctype html>
 <html lang="en">
   <head>
@@ -11,10 +13,17 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="style.css" />
-    <title>Recipe page</title>
+    <title>Omelette Recipe</title>
   </head>
+
   <body>
+    <!-- ****************************************************************************************** -->
+    <!--  ARTICULO RECETA MOSTRADO EN LA PAGINA-->
+    <!--  He utilizado DIV en lugar de la etiqueta artículo para simular los ejemplos de la clasee-->
+    <!--  La receta o el artículo contiene varias secciones-->
+    <!-- ****************************************************************************************** -->
     <div class="container">
+      <!-- ++++++++++++++++++ ENCABEZADO ++++++++++++++++++-->
       <header>
         <img
           src="images/image-omelette.jpeg"
@@ -27,7 +36,9 @@
           choice of cheese, vegetables, or meats.
         </p>
       </header>
+      <!-- ++++++++++++++++++ SECCIONES ++++++++++++++++++-->
       <main>
+        <!-- Section Preparation -->
         <section class="preparation">
           <h2>Preparation time</h2>
           <ul>
@@ -47,6 +58,7 @@
           </ul>
         </section>
 
+        <!-- Section Ingredients -->
         <section class="ingredients">
           <h2>Ingredients</h2>
           <ul>
@@ -65,6 +77,7 @@
           </ul>
         </section>
 
+        <!-- Section Instructions -->
         <section class="instructions">
           <h2>Instructions</h2>
           <ol>
@@ -112,6 +125,7 @@
           </ol>
         </section>
 
+        <!-- Section Nutrition -->
         <section class="nutrition">
           <h2>Nutrition</h2>
           <p>
