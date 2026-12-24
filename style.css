@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background-color: hsl(30, 54%, 90%);
+  font-family: "Outfit", sans-serif;
+  font-weight: 400;
+  font-size: 16px;
+  line-height: 1.5;
+  color: hsl(30, 10%, 34%);
+}
+.container {
+  max-width: 736px;
+  margin: 123px auto;
+  border-radius: 24px;
+  background-color: hsl(0, 0%, 100%);
+  padding: 40px;
+}
+
+img {
+  display: block;
+  width: 100%;
+  border-radius: 12px;
+  margin-bottom: 40px;
+}
+
+h1,
+h2 {
+  font-family: "Young Serif", serif;
+  line-height: 1;
+  font-weight: 400;
+}
+
+h1 {
+  color: hsl(24, 5%, 18%);
+  font-size: 40px;
+  margin-bottom: 24px;
+}
+
+h2 {
+  color: hsl(14, 45%, 36%);
+  font-size: 28px;
+  margin-bottom: 24px;
+}
+
+ul,
+ol {
+  padding-left: 24px;
+}
+
+ul li {
+  font-size: 12px;
+}
+
+li {
+  color: hsl(14, 45%, 36%);
+  padding-left: 16px;
+  font-weight: 800;
+}
+
+li + li {
+  margin-top: 8px;
+}
+
+.list_text {
+  color: hsl(30, 10%, 34%);
+  font-weight: 400;
+  font-size: 16px;
+}
+
+.preparation {
+  padding: 28px;
+  margin-top: 32px;
+  margin-bottom: 32px;
+  background: hsl(330, 100%, 98%);
+  border-radius: 12px;
+}
+
+.preparation h2 {
+  color: hsl(332, 51%, 32%);
+  font-family: "Outfit", sans-serif;
+  font-size: 20px;
+  font-weight: 600;
+  margin-bottom: 16px;
+}
+
+.preparation li {
+  color: hsl(332, 51%, 32%);
+}
+
+.preparation ul {
+  list-style-type: disc;
+}
+
+.ingredients ul {
+  list-style-type: square;
+}
+
+.ingredients,
+.instructions {
+  padding-bottom: 32px;
+  margin-bottom: 32px;
+  border-bottom: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition p {
+  margin-bottom: 12px;
+}
+
+.nutrition_row {
+  position: relative;
+  padding: 12px 0;
+}
+
+.nutrition_label {
+  display: block;
+  width: 50%;
+  padding-left: 32px;
+}
+
+.nutrition_value {
+  position: absolute;
+  top: 12px;
+  left: 50%;
+  padding-left: 8px;
+  color: hsl(14, 45%, 36%);
+  width: 50%;
+  font-weight: 700;
+}
+
+.nutrition_row + .nutrition_row {
+  border-top: 1px solid hsl(30, 18%, 87%);
+}
+
+.nutrition_row_final {
+  padding-bottom: 0;
+}
